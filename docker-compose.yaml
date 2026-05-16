@@ -1,0 +1,21 @@
+services:
+  bserver:
+    container_name: bserver
+    image: bserver
+    build: Doc/.
+    restart: always
+
+    ports:
+      - "80:80"
+    environment:
+      - TZ=Asia/Kolkata
+    # volumes:
+      # - userdata:/root  # for userdata like ssh something
+      # - SYSTEM_FULL_PATH\Project:/var/www/Project # for code
+
+    networks:
+      - Project
+
+networks:
+  Project:
+    driver: bridge
