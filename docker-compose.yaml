@@ -9,9 +9,8 @@ services:
       - "80:80"
     environment:
       - TZ=Asia/Kolkata
-    # volumes:
-      # - userdata:/root  # for userdata like ssh something
-      # - SYSTEM_FULL_PATH\Project:/var/www/Project # for code
+    volumes:
+      - .\.vscode:/var/www/.vscode
 
     networks:
       - Project
