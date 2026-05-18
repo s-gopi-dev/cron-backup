@@ -68,3 +68,78 @@ If your application requires environment variables or configuration files, you c
 
 - **Remove all stopped containers**: `docker container prune`
 - **Remove all unused images**: `docker image prune`
+
+# How to Run Tasks in VS Code
+
+Open Command Palette for that Press:
+
+### Windows/Linux
+
+```text id="brvk2t"
+Ctrl + Shift + P
+```
+
+### macOS
+
+```text id="mlycxg"
+Cmd + Shift + P
+```
+
+## Run a Task
+
+Select:
+
+```text id="njf0q8"
+Tasks: Run Task
+```
+
+and press **Enter**.
+
+
+## Select the Task
+
+Choose one of the available tasks:
+
+* `Remove empty Lines`
+* `Find Largest File`
+
+
+## Enter Required Inputs
+
+VS Code will prompt for inputs.
+
+### For "Remove empty Lines"
+
+Provide:
+
+* Input file path
+* Output file name
+
+Example:
+
+```text id="4drhsp"
+/home/user/sample.txt
+```
+
+```text id="6lhy8s"
+cleaned.txt
+```
+
+### For "Find Largest File"
+
+Provide:
+
+* Directory path to scan
+
+Example:
+
+```text id="x6r1q1"
+/app/logs
+```
+
+
+## View Output
+
+The command runs in the **VS Code Integrated Terminal**.
+
+The output/result will appear there.
